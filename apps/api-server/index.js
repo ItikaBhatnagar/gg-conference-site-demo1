@@ -1,0 +1,97 @@
+require("dotenv").config();
+const express = require("express");
+const cors = require("cors");
+const { prisma } = require("db");
+
+const app = express();
+const PORT = process.env.PORT || 5000;
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "admin123";
+const ADMIN_KEY = process.env.ADMIN_KEY || "conf2026admin";
+const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
+
+app.use(cors({ origin: FRONTEND_URL, credentials: true }));
+app.use(express.json({ limit: "10mb" }));
+app.use(express.urlencoded({ extended: true, limit: "10mb" }));
+
+// ── Health Check ─────────────────────────────────────────────────────────────
+app.get("/api/healthz", (_req, res) => {
+  res.json({ status: "ok", timestamp: new Date().toISOString() });
+});
+
+// ── POST /api/register ───────────────────────────────────────────────────────
+app.post("/api/register", async (req, res) => {
+  try {
+    const { name, email, phone, institution, theme, abstract, presentationType, presentationTitle } = req.body;
+
+    if (!name || !email || !phone || !institution) {
+      return res.status(400).json({
+        error: "validation_error",
+        message: "name, email, phone, and institution are required.",
+      });
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return res.status(400).json({ error: "validation_error", message: "Invalid email address." });
+    }
+
+    const existing = await prisma.registration.findUnique({ where: { email } });
+    if (existing) {
+      return res.status(409).json({ error: "duplicate_email", message: "This email is already registered." });
+    }
+
+    const registration = await prisma.registration.create({
+      data: {
+        name:              name.trim(),
+        email:             email.trim().toLowerCase(),
+        phone:             phone.trim(),
+        institution:       institution.trim(),
+        theme:             theme?.trim() || null,
+        abstract:          abstract?.trim() || null,
+        presentationType:  presentationType || "attendee",
+        presentationTitle: presentationTitle?.trim() || null,
+      },
+    });
+
+    console.log(`[REGISTER] ${registration.name} (${registration.email}) — ${registration.presentationType}`);
+
+    return res.status(201).json({
+      success: true,
+      message: "Registration successful!",
+      data: { id: registration.id, name: registration.name, email: registration.email, createdAt: registration.createdAt },
+    });
+  } catch (error) {
+    console.error("[REGISTER] Error:", error);
+    return res.status(500).json({ error: "server_error", message: "Something went wrong. Please try again." });
+  }
+});
+
+// ── GET /api/registrations (Admin) ───────────────────────────────────────────
+app.get("/api/registrations", async (req, res) => {
+  try {
+    const { adminKey } = req.query;
+    if (adminKey !== ADMIN_KEY) {
+      return res.status(401).json({ error: "unauthorized", message: "Invalid admin key." });
+    }
+    const registrations = await prisma.registration.findMany({ orderBy: { createdAt: "desc" } });
+    return res.json({ success: true, total: registrations.length, data: registrations });
+  } catch (error) {
+    console.error("[REGISTRATIONS] Error:", error);
+    return res.status(500).json({ error: "server_error", message: "Failed to fetch registrations." });
+  }
+});
+
+// ── POST /api/admin/login ────────────────────────────────────────────────────
+app.post("/api/admin/login", (req, res) => {
+  const { password } = req.body;
+  if (!password) return res.status(400).json({ error: "validation_error", message: "Password is required." });
+  if (password !== ADMIN_PASSWORD) return res.status(401).json({ error: "invalid_credentials", message: "Invalid password." });
+  return res.json({ success: true, adminKey: ADMIN_KEY });
+});
+
+// ── 404 ──────────────────────────────────────────────────────────────────────
+app.use((_req, res) => res.status(404).json({ error: "not_found", message: "Route not found." }));
+
+// ── Start ─────────────────────────────────────────────────────────────────────
+app.listen(PORT, () => {
+  console.log(`\n🚀 API Server running at http://localhost:${PORT}`);
+});
