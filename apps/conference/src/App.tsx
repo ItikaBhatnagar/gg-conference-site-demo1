@@ -1173,6 +1173,12 @@ export default function App() {
                       placeholder="IIT Kharagpur" className={inputCls} />
                     {errors.institution && <p className="text-red-500 text-xs mt-1">{errors.institution.message}</p>}
                   </div>
+                  <div>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Venue *</label>
+                    <input {...register("venue", { required: "Venue is required" })}
+                      placeholder="Enter venue" className={inputCls} />
+                    {errors.venue && <p className="text-red-500 text-xs mt-1">{errors.venue.message}</p>}
+                  </div>
                 </div>
 
                 <div className="p-5 rounded-2xl border border-[#E5D9C8] bg-[#FAF7F2]">
@@ -1206,12 +1212,6 @@ export default function App() {
                           <option key={t.id} value={t.title}>{t.id}. {t.title}</option>
                         ))}
                       </select>
-                    </div>
-                    <div>
-                      <label className="block text-base font-bold text-[#374151] mb-2">Abstract (max 500 words)</label>
-                      <textarea {...register("abstract")} rows={5}
-                        placeholder="Paste your abstract here…"
-                        className={inputCls + " resize-y"} />
                     </div>
                   </div>
                 )}
