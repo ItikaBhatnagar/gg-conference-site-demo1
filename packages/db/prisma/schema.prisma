@@ -17,7 +17,6 @@ model Registration {
   email             String   @unique
   phone             String
   institution       String
-  venue             String
   presentationType  String   @default("attendee")
   theme             String?
   presentationTitle String?

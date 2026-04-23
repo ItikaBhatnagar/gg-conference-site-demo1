@@ -31,12 +31,12 @@ app.get("/api/healthz", (_req, res) => {
 // ── POST /api/register ───────────────────────────────────────────────────────
 app.post("/api/register", async (req, res) => {
   try {
-    const { name, email, phone, institution, venue, theme, presentationType, presentationTitle } = req.body;
+    const { name, email, phone, institution, theme, presentationType, presentationTitle } = req.body;
 
-    if (!name || !email || !phone || !institution || !venue) {
+    if (!name || !email || !phone || !institution) {
       return res.status(400).json({
         error: "validation_error",
-        message: "name, email, phone, institution, and venue are required.",
+        message: "name, email, phone, and institution are required.",
       });
     }
 
@@ -55,7 +55,6 @@ app.post("/api/register", async (req, res) => {
         email:             email.trim().toLowerCase(),
         phone:             phone.trim(),
         institution:       institution.trim(),
-        venue:             venue.trim(),
         theme:             theme?.trim() || null,
         presentationType:  presentationType || "attendee",
         presentationTitle: presentationTitle?.trim() || null,
