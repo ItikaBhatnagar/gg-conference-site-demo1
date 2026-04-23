@@ -21,37 +21,47 @@ const THEMES = [
     id: "1", title: "Exploration of Critical Resources and Green Energy",
     icon: "⚡", accent: "#1E3A8A", bg: "#EFF6FF",
     faculty: "D. Upadhyay, K. L. Pruseth, P. N. Sinha Roy, D. K. Singha, S. Mukherjee, P. Ganguly",
-    summary: "A forum to advance sustainable exploration of critical minerals and metals underpinning green technologies — covering mineral exploration, renewable energy, energy storage, and pathways to a carbon-neutral future.",
+    summary: "A forum to advance sustainable exploration of critical minerals and metals underpinning green technologies - covering mineral exploration, renewable energy, energy storage, and pathways to a carbon-neutral future.",
+    longDescription: `The Conference on Exploration of Critical Resources and Green Energy aims to provide a distinguished forum for scientists, scholars, industry leaders, and policymakers to deliberate on the sustainable exploration and utilization of critical resources that underpin emerging green technologies. With a focus on advancing research, fostering interdisciplinary dialogue, and addressing the global imperatives of energy transition, this event will examine cutting-edge developments in mineral exploration, renewable energy generation, energy storage, and policy frameworks. The conference will explore the fundamental processes governing the origin, distribution, and formation of critical metals essential for advanced technologies and sustainable energy solutions. This event will highlight recent advances in mineralogical, geochemical, and petrological studies, providing insights into the mechanisms that control the genesis of rare and strategic resources. The conference aspires to enhance collaboration between academia, industry, and governance, thereby contributing to innovative strategies for resource security, technological advancement, and the realization of a sustainable, carbon-neutral future.`,
   },
   {
     id: "2", title: "Safe and Sustainable Water in a Changing World",
     icon: "💧", accent: "#0369A1", bg: "#E0F2FE",
     faculty: "A. Mukherjee, S. P. Sharma",
     summary: "Addressing chronic groundwater depletion, contamination, and climate-driven threats to freshwater. Cross-disciplinary approaches from geosciences, policy, and technology to secure water sustainability globally.",
+    longDescription: `Globally, an urgent need exists for a more in-depth, integrated understanding of groundwater systems and the development and implementation of strategies to address ongoing and worsening challenges, including chronic depletion, widespread contamination, extreme climate effects, and threats to food and water security. Of these, groundwater is regarded as the largest source of fresh water across the globe. This theme emphasizes collaboration and cross-disciplinary approaches, including geosciences, policy, economics, technology and education, to achieve water resources sustainability and the human right to clean water. As the world's population expands, so will the demand for water (specifically groundwater), which is the primary source of water for drinking, sanitation, farming, and energy production, among other things. At the same time, human activities and climate change are disturbing natural water cycles, putting freshwater ecosystems at risk. Pollution, infrastructure development, and resource extraction present further challenges that form a nexus of water sustainability and safety.`,
   },
   {
     id: "3", title: "Climate Change Predictions from Rock Record and Climate Modelling",
     icon: "🌡️", accent: "#B91C1C", bg: "#FEF2F2",
     faculty: "A. K. Gupta, M. K. Bera, S. Dey",
     summary: "Bridging deep-time rock archives — microfossils, ice cores, speleothems — with modern climate models to understand past climate shifts and project future changes driven by human activity.",
+    longDescription: `Earth's climate has undergone major shifts throughout its evolution, including periods of warming and cooling, influenced by factors such as volcanic activity, gas-hydrate dissociation, permafrost degradation, variations in solar energy, changes in Earth's orbit, opening and closing of the seaways, latitudinal distribution of continents, changes in continental areas, and weathering intensity. These natural shifts can be seen in both long-term (like the repeated late Mesozoic warming and cooling, late Paleocene warming, the Cenozoic cooling, early Pliocene warmth and cold intervals of the middle Miocene polar cooling) and short-term paleo records (like the Last Glacial Maximum and Little Ice Age). The recent extreme events since the mid-20th century are driven by human activities, particularly fuel burning, which increases heat-trapping greenhouse gas levels in Earth's atmosphere, raising Earth's average surface temperature. The greenhouse gases trap heat, raising global temperatures and leading to marked changes such as rising ocean acidification, melting ice, sea level rise, and increased extreme weather events. Natural processes, which have been overwhelmed by human activities, can also contribute to short-term climate change, including internal variability (e.g., El Niño, La Niña and the Pacific Decadal Oscillation). While climate modelers use model runs and reanalysis to understand interannual climate variability both present and past, geologists use marine and continental proxies (microfossils, speleothems, tree rings, ocean lake/terrestrial sediments, ice cores, etc.) to understand long-term changes in the earth's climate on decadal to centennial and millennial to million-year time scales. The faculty members at Department of Geology and Geophysics are actively involved in understanding the key processes and products of these major shifts in regional and global climates including the Mesozoic and early Cenozoic warming, Indian monsoon system during the Quaternary and Holocene and their impact on the South Asian human societies.`,
   },
   {
     id: "4", title: "Deep & Surface Earth Processes, Natural Hazards",
     icon: "🏔️", accent: "#065F46", bg: "#ECFDF5",
     faculty: "S. Gupta, S. K. Bhowmik, R. Vadlamani, S. P. Sharma, M. A. Mamtani, A. Basu, P. Sengupta, W. K. Mohanty, D. Upadhyay + 11 more",
     summary: "Investigating lithospheric evolution, erosion, and mass transport alongside the mechanics of earthquakes and landslides — combining geodynamics, petrology, and hazard assessment for risk-informed planning.",
+    longDescription: `Deep Earth processes, unique among the differentiated inner solar system planets, is dynamic and maintains a present-day lithospheric plate tectonic system. However, its evolutionary history, and attendant compositional differences between the differentiated mantle and crust formation processes has been modelled as a transition from stagnant-to-squishy-lid to a mobile-lid geodynamic regime. In this session several approaches to resolve and reconstruct the temporal and chemical lithospheric evolution will utilize geodynamics, petrology, isotope geochemistry, geochronology and modelling of the preserved high-temperature rock record both from cratons and orogenic belts. We aim to focus on critical gaps in understanding petrological, structural and chemical features from the preserved rock record.
+
+Earth Surface Processes vary across spatial and temporal scales. In this session, we focus on quantification of erosion and mass transport over annual to million-year timescales. Multi-proxy approach to understand the landscape evolution is the soul of this session. In the age of Anthropocene, understanding the feedback of anthropogenic activities on Earth Surface Processes is crucial. Studies on assessment and forecasting of human-induced natural hazards will be deeply valued.
+
+Natural hazards such as earthquakes and landslides pose significant threats to life, infrastructure, and socioeconomic stability, particularly in tectonically active and mountainous regions. Earthquakes result from the sudden release of accumulated strain along geological faults, often triggering widespread ground shaking and secondary hazards. Landslides commonly occur due to slope instability driven by seismic activity, intense rainfall, or anthropogenic disturbances. The interaction between earthquakes and landslides amplifies disaster impacts by cascading failures across natural and built environments. Understanding their mechanisms is essential for effective hazard assessment, mitigation, and risk-informed planning.`,
   },
   {
     id: "5", title: "Evolution of Life over Deep Time",
     icon: "🧬", accent: "#6B21A8", bg: "#F5F3FF",
     faculty: "A. K. Gupta, S. Ray, S. Paul, N. Vats",
     summary: "Tracing life's 3.8-billion-year journey from single-celled organisms to complex ecosystems, through fossil records, mass extinction events, and the interplay of tectonics, ocean chemistry, and biology.",
+    longDescription: `Life on Earth experienced numerous evolutionary transitions from simple and complex molecules to the first single-celled organisms, to the origin of multicellularity, to the great radiation events leading to the diversification of organisms across different ecological niches. These long-term paleobiogeological and paleoecological trends are depicted through fossil forms and were significantly altered through mass extinction events and the subsequent resetting of the course of evolution. All these trends and perturbations throughout the last 3.8-3.7 billion years have been facilitated by the continual feedback from the external set of forcing factors, including lithospheric tectonics and magmatism, leading to changes in the chemistry of the oceans and the atmosphere. This session aims to elevate our present understanding of these evolutionary transitions, long-term trends, and the interplay of biotic and abiotic worlds.`,
   },
   {
     id: "6", title: "Planetary Geology",
     icon: "🪐", accent: "#B45309", bg: "#FFFBEB",
     faculty: "S. Gupta, D. Upadhyay, S. K. Ghosh, R. Sarkar",
     summary: "Integrating geology, physics, and space science to study planetary formation, impact metamorphism, and surface processes — advancing India's space missions (Chandrayaan, Mangalyaan) and Solar System research.",
+    longDescription: `Planetary science integrates geology, physics, chemistry, and space science to understand the origin, evolution, and sustainability of planetary bodies, including Earth. It combines laboratory experiments, high-pressure studies, advanced analytical techniques, and numerical modelling to investigate the formation and transformation of planetary materials across time. The discipline addresses fundamental questions related to early Solar System processes, differentiation of planets and asteroids, impact and shock metamorphism, surface alteration, space weathering, and the geological and geochemical records preserved in meteorites and returned samples. By promoting collaboration between academia and space research organizations, and aligning with India's ambitious space missions e.g., Chandrayaan, Mangalyaan, and coming sample-return program, planetary science plays a crucial role in advancing scientific knowledge, training the next generation of researchers, and strengthening India's contributions to global Solar System research.`,
   },
 ];
 
@@ -401,14 +411,14 @@ function DeadlineBanner() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-10">
           <SectionLabel text="⏰ Mark Your Calendar" />
-          <h2 className="text-3xl font-serif font-bold text-[#1E3A8A]">Important Deadlines</h2>
+          <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A]">Important Deadlines</h2>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
           {DEADLINES.map((d, i) => (
             <div key={i} className="rounded-2xl p-6 border-t-4 shadow-card hover:-translate-y-1 transition-all duration-200 flex flex-col gap-2"
               style={{ background: d.bg, borderTopColor: d.accent, borderLeft: "1px solid #E5D9C8", borderRight: "1px solid #E5D9C8", borderBottom: "1px solid #E5D9C8" }}>
-              <p className="text-xs font-semibold leading-snug whitespace-pre-line" style={{ color: d.accent }}>{d.label}</p>
-              <p className="font-bold text-xl mt-auto pt-2" style={{ color: d.accent }}>{d.date}</p>
+              <p className="text-sm font-semibold leading-snug whitespace-pre-line" style={{ color: d.accent }}>{d.label}</p>
+              <p className="font-bold text-2xl mt-auto pt-2" style={{ color: d.accent }}>{d.date}</p>
             </div>
           ))}
         </div>
@@ -463,6 +473,7 @@ function PaymentModal({ onClose }: { onClose: () => void }) {
 // ── MAIN APP ──────────────────────────────────────────────────────────────────
 export default function App() {
   const [page, setPage]                     = useState<"home" | "admin">("home");
+  const [activeTheme, setActiveTheme]       = useState<any | null>(null);
   const [activeDay, setActiveDay]           = useState(0);
   const [venueTab, setVenueTab]             = useState<"venue" | "location" | "city">("venue");
   const [pdfVisible, setPdfVisible]         = useState(false);
@@ -508,12 +519,27 @@ export default function App() {
 
   if (page === "admin") return <AdminPage onBack={() => setPage("home")} />;
 
+  const openThemeModal = (t: any) => setActiveTheme(t);
+  const closeThemeModal = () => setActiveTheme(null);
+
   const inputCls = "w-full px-4 py-3.5 rounded-xl border border-[#E5D9C8] bg-[#FAF7F2] text-[#1A202C] text-base focus:bg-white transition-all placeholder-[#9CA3AF]";
 
   return (
     <div className="min-h-screen bg-[#FAF7F2] text-[#374151] overflow-x-hidden">
       {showPaymentModal && <PaymentModal onClose={() => { setShowPaymentModal(false); scrollTo("confirm-payment"); }} />}
       <Navbar onAdmin={() => setPage("admin")} />
+
+      {activeTheme && (
+        <div className="fixed inset-0 z-50 bg-white overflow-auto">
+          <div className="max-w-5xl mx-auto p-8 md:p-12">
+            <button onClick={closeThemeModal} className="absolute top-6 right-6 bg-[#1E3A8A] text-white rounded-full w-10 h-10 flex items-center justify-center text-xl">✕</button>
+            <div className="mt-6">
+              <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">{activeTheme.title}</h2>
+              <p className="text-[#374151] text-lg leading-relaxed whitespace-pre-line">{activeTheme.longDescription ?? activeTheme.summary}</p>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* ── HERO ─────────────────────────────────────────────────────────── */}
       <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -542,42 +568,68 @@ export default function App() {
             Dept. of Geology &amp; Geophysics · IIT Kharagpur
           </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-extrabold leading-tight mb-6 text-white text-shadow-strong" style={{ lineHeight: 1.15 }}>
+          <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif font-extrabold leading-tight mb-6 text-white text-shadow-strong" style={{ lineHeight: 1.15 }}>
             Science for the<br />
             <span className="text-shadow-strong" style={{ color: "#E8C99A" }}>
               Sustainable Earth
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-white font-bold tracking-wide mb-5 text-shadow-md">
+          <p className="text-2xl md:text-3xl text-white font-bold tracking-wide mb-5 text-shadow-md">
             Platinum Jubilee Celebration of IIT Kharagpur
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 mb-12 text-white/95 text-sm font-semibold flex-wrap text-shadow-sm">
-            <span className="flex items-center gap-2"><span className="text-[#E8C99A]">📅</span>3-Day International Conference</span>
-            <span className="hidden sm:block text-white/40">|</span>
-            <span className="flex items-center gap-2"><span className="text-[#E8C99A]">🗓️</span>13 – 15 November, 2026</span>
-            <span className="hidden sm:block text-white/40">|</span>
-            <span className="flex items-center gap-2"><span className="text-[#E8C99A]">📍</span>Kalidas Auditorium, IIT Kharagpur</span>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mb-12 flex-wrap">
+            <div className="flex items-center gap-3 bg-white/15 backdrop-blur-sm border border-white/25 rounded-2xl px-5 py-3.5 text-white font-bold text-base hover:bg-white/20 transition-all cursor-default shadow-lg text-shadow-sm">
+              <span className="text-2xl">📅</span>
+              <span>3-Day International Conference</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white/15 backdrop-blur-sm border border-white/25 rounded-2xl px-5 py-3.5 text-white font-bold text-base hover:bg-white/20 transition-all cursor-default shadow-lg text-shadow-sm">
+              <span className="text-2xl">🗓️</span>
+              <span>13 – 15 November, 2026</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white/15 backdrop-blur-sm border border-white/25 rounded-2xl px-5 py-3.5 text-white font-bold text-base hover:bg-white/20 transition-all cursor-default shadow-lg text-shadow-sm">
+              <span className="text-2xl">📍</span>
+              <span>Kalidas Auditorium, IIT Kharagpur</span>
+            </div>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button onClick={() => scrollTo("payment")}
-              className="px-10 py-4 rounded-xl bg-[#C4A484] hover:bg-[#B08B69] text-white font-extrabold text-base shadow-royal transition-all hover:-translate-y-1 text-shadow-sm border-2 border-[#E8C99A]/30">
+              className="px-10 py-4 rounded-xl bg-[#C4A484] hover:bg-[#B08B69] text-white font-extrabold text-lg shadow-royal transition-all hover:-translate-y-1 text-shadow-sm border-2 border-[#E8C99A]/30">
               Register Now →
             </button>
             <button onClick={() => scrollTo("brochure")}
-              className="px-10 py-4 rounded-xl bg-white text-[#1E3A8A] font-extrabold text-base shadow-lg transition-all hover:-translate-y-1 hover:bg-[#EFF6FF] border-2 border-white">
+              className="px-10 py-4 rounded-xl bg-white text-[#1E3A8A] font-extrabold text-lg shadow-lg transition-all hover:-translate-y-1 hover:bg-[#EFF6FF] border-2 border-white">
               Download Brochure
             </button>
           </div>
 
-          <div className="mt-20 grid grid-cols-3 gap-4 max-w-md mx-auto">
-            {[["380+","Participants"],["6","Themes"],["24+","Invited Talks"]].map(([v, l]) => (
-              <div key={l} className="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 text-center">
-                <p className="text-2xl font-serif font-bold text-white">{v}</p>
-                <p className="text-white/60 text-xs mt-1">{l}</p>
-              </div>
+          <div className="mt-20 grid grid-cols-3 gap-5 max-w-2xl mx-auto">
+            {[
+              {v: "380+", l: "Participants", icon: "👥", color: "from-blue-500/30 to-blue-500/10", clickable: false},
+              {v: "6", l: "Themes", icon: "🎯", color: "from-emerald-500/30 to-emerald-500/10", clickable: true},
+              {v: "24+", l: "Invited Talks", icon: "🎤", color: "from-amber-500/30 to-amber-500/10", clickable: false}
+            ].map((item) => (
+              <button key={item.l} 
+                onClick={() => item.clickable && scrollTo("themes")}
+                disabled={!item.clickable}
+                className={`${item.clickable ? 'cursor-pointer' : 'cursor-default'} bg-gradient-to-br ${item.color} backdrop-blur-xl border border-white/30 rounded-3xl p-8 text-center hover:border-white/50 transition-all duration-300 group relative overflow-hidden`}
+                style={{ 
+                  background: `linear-gradient(135deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.04) 100%)`,
+                  boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.15)"
+                }}>
+                {item.clickable && (
+                  <div className="absolute top-2 right-2 bg-white/20 rounded-full px-2 py-1 text-xs font-bold text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                    Click
+                  </div>
+                )}
+                <div className={`text-5xl mb-3 ${item.clickable ? 'group-hover:scale-110 group-hover:rotate-12' : 'group-hover:scale-110'} transition-transform duration-300`}>{item.icon}</div>
+                <p className="text-4xl md:text-5xl font-serif font-extrabold text-white mb-2 drop-shadow-lg">{item.v}</p>
+                <p className={`text-white/80 text-sm font-semibold tracking-wide uppercase ${item.clickable ? 'group-hover:text-white transition-colors' : ''}`}>{item.l}</p>
+                {item.clickable && <p className="text-xs text-white/60 mt-2 opacity-0 group-hover:opacity-100 transition-opacity">→ View all themes</p>}
+                <div className="absolute inset-0 rounded-3xl opacity-0 group-hover:opacity-20 transition-opacity pointer-events-none" style={{background: "radial-gradient(circle at top right, #fff, transparent)"}} />
+              </button>
             ))}
           </div>
         </div>
@@ -598,20 +650,20 @@ export default function App() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <SectionLabel text="About the Conference" />
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-6 leading-tight">
+              <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-6 leading-tight">
                 Pioneering Solutions<br />for Our Planet
               </h2>
-              <p className="text-[#374151] text-lg leading-relaxed mb-5">
+              <p className="text-[#374151] text-xl leading-relaxed mb-5">
                 Organised by the <span className="text-[#1E3A8A] font-bold">Department of Geology and Geophysics, IIT Kharagpur</span> as part of its <span className="text-[#9C7B4A] font-bold">Platinum Jubilee</span> celebrations, SSE 2026 unites leading earth scientists, researchers, and policymakers from around the world.
               </p>
-              <p className="text-[#6B7280] leading-relaxed mb-10 text-base">
+              <p className="text-[#6B7280] leading-relaxed mb-10 text-lg">
                 Six interdisciplinary themes covering critical resources, water, climate, Earth processes, evolution of life, and planetary geology — fostering dialogue that bridges academia, industry, and governance.
               </p>
               <div className="grid grid-cols-3 gap-4">
                 {[["380–400","Expected Participants"],["6","Scientific Themes"],["33","Faculty Members"]].map(([v, l]) => (
                   <div key={l} className="card p-5 text-center">
-                    <p className="text-2xl font-serif font-bold text-royal-gradient">{v}</p>
-                    <p className="text-xs text-[#6B7280] mt-1.5 leading-snug">{l}</p>
+                    <p className="text-3xl font-serif font-bold text-royal-gradient">{v}</p>
+                    <p className="text-sm text-[#6B7280] mt-1.5 leading-snug">{l}</p>
                   </div>
                 ))}
               </div>
@@ -636,28 +688,31 @@ export default function App() {
         <div ref={themesReveal.ref} className={`max-w-7xl mx-auto px-6 ${reveal(themesReveal.visible)}`}>
           <div className="text-center mb-14">
             <SectionLabel text="Research Tracks" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Conference Themes</h2>
-            <p className="text-[#6B7280] text-lg max-w-2xl mx-auto">Six interdisciplinary tracks spanning the full spectrum of Earth and planetary sciences.</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Conference Themes</h2>
+            <p className="text-[#6B7280] text-xl max-w-2xl mx-auto">Six interdisciplinary tracks spanning the full spectrum of Earth and planetary sciences.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {THEMES.map((t) => (
-              <div key={t.id}
-                className="rounded-2xl p-7 border border-[#E5D9C8] shadow-card hover:shadow-card-md hover:-translate-y-1.5 transition-all duration-300 cursor-default"
+              <button key={t.id}
+                type="button"
+                onClick={() => openThemeModal(t)}
+                className="rounded-2xl p-7 border border-[#E5D9C8] shadow-card hover:shadow-card-md hover:-translate-y-1.5 transition-all duration-300 cursor-pointer text-left group relative overflow-hidden"
                 style={{ background: t.bg }}>
+                {/* Hover accent line */}
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r transition-all duration-300 opacity-0 group-hover:opacity-100" style={{ background: `linear-gradient(90deg, ${t.accent}, transparent)` }} />
+                
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl shrink-0 bg-white shadow-sm border border-[#E5D9C8]">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl shrink-0 bg-white shadow-sm border border-[#E5D9C8] group-hover:scale-110 transition-transform duration-300">
                     {t.icon}
                   </div>
-                  <div>
-                    <span className="text-xs font-bold tracking-wider uppercase" style={{ color: t.accent }}>Theme {t.id}</span>
-                    <h3 className="text-sm font-bold mt-1 leading-snug" style={{ color: t.accent }}>{t.title}</h3>
+                  <div className="flex-1">
+                    <span className="text-sm font-bold tracking-wider uppercase" style={{ color: t.accent }}>Theme {t.id}</span>
+                    <h3 className="text-xl font-bold mt-1 leading-snug group-hover:translate-x-1 transition-transform" style={{ color: t.accent }}>{t.title}</h3>
                   </div>
+                  <span className="text-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 mt-1">→</span>
                 </div>
-                <p className="text-[#374151] text-sm leading-relaxed mb-3">{t.summary}</p>
-                <p className="text-[#6B7280] text-xs leading-relaxed border-t border-[#E5D9C8] pt-3">
-                  <span className="font-semibold text-[#9C7B4A]">Faculty: </span>{t.faculty}
-                </p>
-              </div>
+                <p className="text-[#374151] text-base leading-relaxed mb-3">{t.summary}</p>
+              </button>
             ))}
           </div>
         </div>
@@ -668,14 +723,14 @@ export default function App() {
         <div ref={scheduleReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(scheduleReveal.visible)}`}>
           <div className="text-center mb-12">
             <SectionLabel text="Programme" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Event Schedule</h2>
-            <p className="text-[#6B7280] text-lg">Three days — based on the official conference brochure.</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Event Schedule</h2>
+            <p className="text-[#6B7280] text-xl">Three days — based on the official conference brochure.</p>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
             {SCHEDULE.map((d, i) => (
               <button key={i} onClick={() => setActiveDay(i)}
-                className={`px-6 py-3 rounded-xl text-sm font-bold tracking-wide border transition-all duration-200 ${
+                className={`px-6 py-3 rounded-xl text-base font-bold tracking-wide border transition-all duration-200 ${
                   activeDay === i
                     ? "bg-[#1E3A8A] text-white border-transparent shadow-royal"
                     : "bg-white border-[#E5D9C8] text-[#374151] hover:border-[#1E3A8A] hover:text-[#1E3A8A]"
@@ -683,8 +738,8 @@ export default function App() {
                 {d.day}
               </button>
             ))}
-            <a href="/assets/schedule.pdf" target="_blank" rel="noopener noreferrer"
-              className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white border border-[#E5D9C8] text-[#374151] font-bold text-sm hover:border-[#C4A484] hover:text-[#9C7B4A] transition-all">
+            <a href="/assets/conference_schedule.pdf" target="_blank" rel="noopener noreferrer"
+              className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white border border-[#E5D9C8] text-[#374151] font-bold text-base hover:border-[#C4A484] hover:text-[#9C7B4A] transition-all">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
               </svg>
@@ -694,20 +749,20 @@ export default function App() {
 
           <div className="card overflow-hidden">
             <div className="px-7 py-5 border-b border-[#E5D9C8] flex items-center gap-3 bg-[#FAF7F2]">
-              <span className="text-2xl">📅</span>
+              <span className="text-3xl">📅</span>
               <div>
-                <h3 className="font-serif font-bold text-[#1E3A8A] text-xl">{SCHEDULE[activeDay].day}</h3>
-                <p className="text-[#C4A484] text-sm font-semibold">{SCHEDULE[activeDay].date}</p>
+                <h3 className="font-serif font-bold text-[#1E3A8A] text-2xl">{SCHEDULE[activeDay].day}</h3>
+                <p className="text-[#C4A484] text-base font-semibold">{SCHEDULE[activeDay].date}</p>
               </div>
             </div>
             <div className="divide-y divide-[#F4EDE2]">
               {SCHEDULE[activeDay].events.map((ev, i) => (
                 <div key={i}
                   className={`flex items-start gap-4 px-7 py-4 hover:bg-[#FAF7F2] transition-colors ${ev.badge === "Break" ? "opacity-55" : ""}`}>
-                  <p className="text-[#9CA3AF] text-xs font-mono whitespace-nowrap mt-1 min-w-[115px]">{ev.time}</p>
+                  <p className="text-[#9CA3AF] text-sm font-mono whitespace-nowrap mt-1 min-w-[115px]">{ev.time}</p>
                   <div className="flex flex-1 items-start justify-between gap-3 flex-wrap">
-                    <p className="text-base font-medium text-[#374151]">{ev.title}</p>
-                    <span className={`shrink-0 text-xs px-2.5 py-0.5 rounded-md font-semibold ${BADGE[ev.badge] ?? ""}`}>{ev.badge}</span>
+                    <p className="text-lg font-medium text-[#374151]">{ev.title}</p>
+                    <span className={`shrink-0 text-sm px-2.5 py-0.5 rounded-md font-semibold ${BADGE[ev.badge] ?? ""}`}>{ev.badge}</span>
                   </div>
                 </div>
               ))}
@@ -721,8 +776,8 @@ export default function App() {
         <div ref={qrReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(qrReveal.visible)}`}>
           <div className="text-center mb-12">
             <SectionLabel text="Abstract Submission" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Scan and Fill Details</h2>
-            <p className="text-[#6B7280] text-lg max-w-xl mx-auto">Scan the QR code below and submit your details in a proper manner.</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Scan and Fill Details</h2>
+            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">Scan the QR code below and submit your details in a proper manner.</p>
           </div>
 
           <div className="flex flex-col md:flex-row items-center justify-center gap-12">
@@ -739,13 +794,13 @@ export default function App() {
                 <svg className="w-4 h-4 text-[#1E3A8A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
                 </svg>
-                <p className="text-sm font-semibold text-[#1E3A8A]">Scan and submit details in a proper manner</p>
+                <p className="text-base font-semibold text-[#1E3A8A]">Scan and submit details in a proper manner</p>
               </div>
             </div>
 
             {/* Instructions */}
             <div className="max-w-sm">
-              <h3 className="text-xl font-serif font-bold text-[#1E3A8A] mb-4">How to Submit</h3>
+              <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-4">How to Submit</h3>
               <div className="space-y-4">
                 {[
                   { n: "1", text: "Scan the QR code using your smartphone camera" },
@@ -755,14 +810,14 @@ export default function App() {
                   { n: "5", text: "Submit before the deadline: 31 August 2026" },
                 ].map(s => (
                   <div key={s.n} className="flex items-start gap-4">
-                    <span className="w-7 h-7 rounded-full bg-[#1E3A8A] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{s.n}</span>
-                    <p className="text-[#374151] text-base">{s.text}</p>
+                    <span className="w-7 h-7 rounded-full bg-[#1E3A8A] text-white text-sm font-bold flex items-center justify-center shrink-0 mt-0.5">{s.n}</span>
+                    <p className="text-[#374151] text-lg">{s.text}</p>
                   </div>
                 ))}
               </div>
               <div className="mt-6 p-4 rounded-xl bg-[#F4EDE2] border border-[#E5D9C8]">
-                <p className="text-xs text-[#9C7B4A] font-bold uppercase tracking-wide mb-1">Submission Deadline</p>
-                <p className="text-[#1E3A8A] font-bold text-lg">31 August 2026</p>
+                <p className="text-sm text-[#9C7B4A] font-bold uppercase tracking-wide mb-1">Submission Deadline</p>
+                <p className="text-[#1E3A8A] font-bold text-2xl">31 August 2026</p>
               </div>
             </div>
           </div>
@@ -774,8 +829,8 @@ export default function App() {
         <div ref={brochureReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(brochureReveal.visible)}`}>
           <div className="text-center mb-12">
             <SectionLabel text="Conference Brochure" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Download the Brochure</h2>
-            <p className="text-[#6B7280] text-lg max-w-xl mx-auto">
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Download the Brochure</h2>
+            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">
               Official conference brochure with themes, speakers, schedule, and registration details.
             </p>
           </div>
@@ -783,7 +838,7 @@ export default function App() {
           <div className="card overflow-hidden">
             <div className="flex flex-wrap items-center gap-3 p-6 border-b border-[#E5D9C8] bg-[#FAF7F2]">
               <button onClick={() => setPdfVisible(!pdfVisible)}
-                className="flex items-center gap-2 px-6 py-3 rounded-xl btn-primary text-white font-bold text-sm shadow-royal">
+                className="flex items-center gap-2 px-6 py-3 rounded-xl btn-primary text-white font-bold text-base shadow-royal">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
@@ -791,14 +846,14 @@ export default function App() {
                 {pdfVisible ? "Hide Brochure" : "View Brochure"}
               </button>
               <a href="/assets/brochure.pdf" download
-                className="flex items-center gap-2 px-6 py-3 rounded-xl btn-outline font-bold text-sm">
+                className="flex items-center gap-2 px-6 py-3 rounded-xl btn-outline font-bold text-base">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
                 Download PDF
               </a>
               <a href="/assets/brochure.pdf" target="_blank" rel="noopener noreferrer"
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-[#F4EDE2] border border-[#E5D9C8] text-[#9C7B4A] font-bold text-sm hover:bg-[#DEC9AE] transition-all">
+                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-[#F4EDE2] border border-[#E5D9C8] text-[#9C7B4A] font-bold text-base hover:bg-[#DEC9AE] transition-all">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
@@ -814,7 +869,7 @@ export default function App() {
                   <svg className="w-10 h-10 text-[#E5D9C8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
-                  <p className="text-sm font-medium">Click "View Brochure" to preview the PDF inline</p>
+                  <p className="text-base font-medium">Click "View Brochure" to preview the PDF inline</p>
                 </div>
               )}
             </div>
@@ -827,8 +882,8 @@ export default function App() {
         <div ref={venueReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(venueReveal.visible)}`}>
           <div className="text-center mb-12">
             <SectionLabel text="Getting There" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Venue &amp; Location</h2>
-            <p className="text-[#6B7280] text-lg">Everything you need to plan your visit to IIT Kharagpur.</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Venue &amp; Location</h2>
+            <p className="text-[#6B7280] text-xl">Everything you need to plan your visit to IIT Kharagpur.</p>
           </div>
 
           <div className="flex gap-1 justify-center mb-8 bg-[#F4EDE2] border border-[#E5D9C8] rounded-2xl p-1.5 max-w-sm mx-auto">
@@ -958,8 +1013,8 @@ export default function App() {
         <div ref={paymentReveal.ref} className={`max-w-3xl mx-auto px-6 ${reveal(paymentReveal.visible)}`}>
           <div className="text-center mb-10">
             <SectionLabel text="Step 1 of 2 — Payment" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Registration &amp; Payment</h2>
-            <p className="text-[#6B7280] text-lg max-w-xl mx-auto">
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Registration &amp; Payment</h2>
+            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">
               Complete the registration fee payment before submitting your abstract. Use the QR code to pay via UPI.
             </p>
           </div>
@@ -978,17 +1033,17 @@ export default function App() {
               </div>
               {/* Info */}
               <div className="flex-1">
-                <h3 className="text-xl font-serif font-bold text-[#1E3A8A] mb-3">How to Pay</h3>
+                <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-3">How to Pay</h3>
                 <ol className="space-y-3 mb-6">
                   {["Scan the QR code using any UPI app (GPay, PhonePe, Paytm, etc.)", "Pay the registration fee of ₹500", "Note down your Transaction ID from the payment receipt", "Fill the Payment Confirmation form below to unlock abstract submission"].map((s, i) => (
-                    <li key={i} className="flex items-start gap-3 text-[#374151] text-sm">
+                    <li key={i} className="flex items-start gap-3 text-[#374151] text-base">
                       <span className="w-6 h-6 rounded-full bg-[#1E3A8A] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{i+1}</span>
                       <span>{s}</span>
                     </li>
                   ))}
                 </ol>
                 <button onClick={() => { setShowPaymentModal(true); }}
-                  className="flex items-center gap-2.5 px-7 py-4 rounded-xl btn-primary text-white font-bold text-sm shadow-royal">
+                  className="flex items-center gap-2.5 px-7 py-4 rounded-xl btn-primary text-white font-bold text-base shadow-royal">
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
                   </svg>
@@ -1005,8 +1060,8 @@ export default function App() {
         <div ref={confirmReveal.ref} className={`max-w-2xl mx-auto px-6 ${reveal(confirmReveal.visible)}`}>
           <div className="text-center mb-10">
             <SectionLabel text="Step 2 of 2 — Confirmation" />
-            <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1E3A8A] mb-3">Confirm Your Payment</h2>
-            <p className="text-[#6B7280]">Fill in your payment details below. Abstract submission will unlock once confirmed.</p>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-3">Confirm Your Payment</h2>
+            <p className="text-[#6B7280] text-lg">Fill in your payment details below. Abstract submission will unlock once confirmed.</p>
           </div>
 
           {isPaymentConfirmed ? (
@@ -1040,24 +1095,24 @@ export default function App() {
                 }}>
                 <div className="grid md:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Full Name *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Full Name *</label>
                     <input name="name" required placeholder="Your name" className={inputCls} />
                   </div>
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Email Address *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Email Address *</label>
                     <input name="email" type="email" required placeholder="you@email.com" className={inputCls} />
                   </div>
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Transaction ID *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Transaction ID *</label>
                     <input name="txnId" required placeholder="e.g. T2024112312345" className={inputCls} />
                   </div>
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Amount Paid *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Amount Paid *</label>
                     <input name="amount" required placeholder="₹500" defaultValue="₹500" className={inputCls} />
                   </div>
                 </div>
                 <div>
-                  <label className="block text-sm font-bold text-[#374151] mb-2">Upload Payment Screenshot <span className="text-[#9CA3AF] font-normal">(optional)</span></label>
+                  <label className="block text-base font-bold text-[#374151] mb-2">Upload Payment Screenshot <span className="text-[#9CA3AF] font-normal">(optional)</span></label>
                   <input name="screenshot" type="file" accept="image/*"
                     className="w-full text-sm text-[#374151] file:mr-4 file:py-2.5 file:px-5 file:rounded-xl file:border-0 file:text-sm file:font-bold file:bg-[#EFF6FF] file:text-[#1E3A8A] hover:file:bg-[#DBEAFE] border border-[#E5D9C8] rounded-xl p-2 bg-[#FAF7F2] cursor-pointer transition-all" />
                 </div>
@@ -1076,8 +1131,8 @@ export default function App() {
         <div ref={registerReveal.ref} className={`max-w-3xl mx-auto px-6 ${reveal(registerReveal.visible)}`}>
           <div className="text-center mb-12">
             <SectionLabel text="Join Us" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-4">Register for SSE 2026</h2>
-            <p className="text-[#6B7280] text-lg">Secure your place. Abstract submission for Oral &amp; Poster presenters.</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Register for SSE 2026</h2>
+            <p className="text-[#6B7280] text-xl">Secure your place. Abstract submission for Oral &amp; Poster presenters.</p>
           </div>
 
           <div className="card p-8 md:p-10">
@@ -1085,9 +1140,9 @@ export default function App() {
               <div className="text-center py-10">
                 <div className="w-20 h-20 rounded-full bg-[#1E3A8A] flex items-center justify-center text-3xl mx-auto mb-6 text-white shadow-royal">✓</div>
                 <h3 className="text-2xl font-bold text-[#1E3A8A] mb-3">Registration Successful!</h3>
-                <p className="text-[#6B7280] mb-8">{formMessage}</p>
+                <p className="text-[#6B7280] text-lg mb-8">{formMessage}</p>
                 <button onClick={() => setFormStatus("idle")}
-                  className="px-6 py-3 rounded-xl btn-outline font-semibold text-sm">
+                  className="px-6 py-3 rounded-xl btn-outline font-semibold text-base">
                   Register Another Person
                 </button>
               </div>
@@ -1095,25 +1150,25 @@ export default function App() {
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Full Name *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Full Name *</label>
                     <input {...register("name", { required: "Name is required", minLength: { value: 2, message: "Too short" } })}
                       placeholder="Dr. Jane Doe" className={inputCls} />
                     {errors.name && <p className="text-red-500 text-xs mt-1">{errors.name.message}</p>}
                   </div>
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Email Address *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Email Address *</label>
                     <input {...register("email", { required: "Email is required", pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: "Invalid email" } })}
                       type="email" placeholder="jane@university.edu" className={inputCls} />
                     {errors.email && <p className="text-red-500 text-xs mt-1">{errors.email.message}</p>}
                   </div>
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Phone Number *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Phone Number *</label>
                     <input {...register("phone", { required: "Phone is required" })}
                       placeholder="+91 98765 43210" className={inputCls} />
                     {errors.phone && <p className="text-red-500 text-xs mt-1">{errors.phone.message}</p>}
                   </div>
                   <div>
-                    <label className="block text-sm font-bold text-[#374151] mb-2">Institution / Organization *</label>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Institution / Organization *</label>
                     <input {...register("institution", { required: "Institution is required" })}
                       placeholder="IIT Kharagpur" className={inputCls} />
                     {errors.institution && <p className="text-red-500 text-xs mt-1">{errors.institution.message}</p>}
@@ -1121,7 +1176,7 @@ export default function App() {
                 </div>
 
                 <div className="p-5 rounded-2xl border border-[#E5D9C8] bg-[#FAF7F2]">
-                  <label className="block text-sm font-bold text-[#374151] mb-4">Participation Type *</label>
+                  <label className="block text-base font-bold text-[#374151] mb-4">Participation Type *</label>
                   <div className="grid grid-cols-3 gap-3">
                     {(["attendee","oral","poster"] as const).map(t => (
                       <label key={t}
@@ -1140,12 +1195,12 @@ export default function App() {
                 {(presentationType === "oral" || presentationType === "poster") && (
                   <div className="space-y-5">
                     <div>
-                      <label className="block text-sm font-bold text-[#374151] mb-2">Presentation Title</label>
+                      <label className="block text-base font-bold text-[#374151] mb-2">Presentation Title</label>
                       <input {...register("presentationTitle")}
                         placeholder="Enter the title of your paper / presentation" className={inputCls} />
                     </div>
                     <div>
-                      <label className="block text-sm font-bold text-[#374151] mb-2">Related Theme</label>
+                      <label className="block text-base font-bold text-[#374151] mb-2">Related Theme</label>
                       <select {...register("theme")} className={inputCls + " cursor-pointer"}>
                         {THEMES.map(t => (
                           <option key={t.id} value={t.title}>{t.id}. {t.title}</option>
@@ -1153,7 +1208,7 @@ export default function App() {
                       </select>
                     </div>
                     <div>
-                      <label className="block text-sm font-bold text-[#374151] mb-2">Abstract (max 500 words)</label>
+                      <label className="block text-base font-bold text-[#374151] mb-2">Abstract (max 500 words)</label>
                       <textarea {...register("abstract")} rows={5}
                         placeholder="Paste your abstract here…"
                         className={inputCls + " resize-y"} />
@@ -1179,7 +1234,7 @@ export default function App() {
                 <button type="submit"
                   disabled={formStatus === "loading" || !isPaymentConfirmed}
                   title={!isPaymentConfirmed ? "Complete payment confirmation above to unlock" : undefined}
-                  className="w-full py-4 rounded-xl btn-primary text-white font-bold text-base shadow-royal disabled:opacity-40 disabled:cursor-not-allowed">
+                  className="w-full py-4 rounded-xl btn-primary text-white font-bold text-lg shadow-royal disabled:opacity-40 disabled:cursor-not-allowed">
                   {formStatus === "loading" ? "Submitting…" : isPaymentConfirmed ? "Submit Registration" : "🔒 Payment Required to Submit"}
                 </button>
               </form>
@@ -1193,8 +1248,8 @@ export default function App() {
         <div ref={contactReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(contactReveal.visible)}`}>
           <div className="text-center mb-14">
             <p className="section-label text-[#C4A484] mb-3">Get In Touch</p>
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">Contact Us</h2>
-            <p className="text-blue-200 text-lg">For queries, sponsorships, and correspondence.</p>
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-white mb-4">Contact Us</h2>
+            <p className="text-blue-200 text-xl">For queries, sponsorships, and correspondence.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20">

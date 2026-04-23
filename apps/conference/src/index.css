@@ -8,8 +8,8 @@ body {
   background-color: #FAF7F2;
   color: #374151;
   font-family: "Inter", system-ui, sans-serif;
-  font-size: 17px;
-  line-height: 1.7;
+  font-size: 18px;
+  line-height: 1.8;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -72,7 +72,7 @@ body {
 
 /* Section label */
 .section-label {
-  font-size: 0.7rem;
+  font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;

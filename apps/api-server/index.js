@@ -1,17 +1,27 @@
 require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
+const path = require("path");
 const { prisma } = require("db");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "admin123";
 const ADMIN_KEY = process.env.ADMIN_KEY || "conf2026admin";
-const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
+const NODE_ENV = process.env.NODE_ENV || "development";
 
-app.use(cors({ origin: FRONTEND_URL, credentials: true }));
+// ── CORS Configuration ───────────────────────────────────────────────────────
+const corsOptions = {
+  origin: NODE_ENV === "production" ? true : "http://localhost:5173",
+  credentials: true,
+};
+app.use(cors(corsOptions));
 app.use(express.json({ limit: "10mb" }));
 app.use(express.urlencoded({ extended: true, limit: "10mb" }));
+
+// ── Serve Static Files (Frontend) ────────────────────────────────────────────
+app.use(express.static(path.join(__dirname, "../conference/dist")));
+
 
 // ── Health Check ─────────────────────────────────────────────────────────────
 app.get("/api/healthz", (_req, res) => {
@@ -88,10 +98,15 @@ app.post("/api/admin/login", (req, res) => {
   return res.json({ success: true, adminKey: ADMIN_KEY });
 });
 
-// ── 404 ──────────────────────────────────────────────────────────────────────
-app.use((_req, res) => res.status(404).json({ error: "not_found", message: "Route not found." }));
+// ── Catch-All SPA Handler (for React Router) ─────────────────────────────────
+app.get("*", (_req, res) => {
+  res.sendFile(path.join(__dirname, "../conference/dist/index.html"));
+});
 
 // ── Start ─────────────────────────────────────────────────────────────────────
 app.listen(PORT, () => {
-  console.log(`\n🚀 API Server running at http://localhost:${PORT}`);
+  console.log(
+    `\n🚀 API Server running at http://localhost:${PORT}\n📱 Frontend served from ${path.join(__dirname, "../conference/dist")}\n`
+  );
 });
+
