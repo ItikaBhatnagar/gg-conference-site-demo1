@@ -771,55 +771,133 @@ export default function App() {
         </div>
       </section>
 
-      {/* ── QR / ABSTRACT SUBMISSION ─────────────────────────────────────── */}
-      <section id="abstract" className="py-24 bg-white border-y border-[#E5D9C8]">
-        <div ref={qrReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(qrReveal.visible)}`}>
+      {/* ── VENUE / LOCATION / HOST CITY ─────────────────────────────────── */}
+      <section id="venue" className="py-24 bg-white border-y border-[#E5D9C8]">
+        <div ref={venueReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(venueReveal.visible)}`}>
           <div className="text-center mb-12">
-            <SectionLabel text="Abstract Submission" />
-            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Scan and Fill Details</h2>
-            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">Scan the QR code below and submit your details in a proper manner.</p>
+            <SectionLabel text="Getting There" />
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Venue &amp; Location</h2>
+            <p className="text-[#6B7280] text-xl">Everything you need to plan your visit to IIT Kharagpur.</p>
           </div>
 
-          <div className="flex flex-col md:flex-row items-center justify-center gap-12">
-            {/* QR Code */}
-            <div className="flex flex-col items-center gap-6">
-              <div className="bg-white rounded-3xl p-6 shadow-card-md border-2 border-[#E5D9C8]">
-                <img
-                  src="/assets/qr.png"
-                  alt="QR Code for Abstract Submission"
-                  className="w-56 h-56 object-contain"
-                />
-              </div>
-              <div className="flex items-center gap-2 bg-[#EFF6FF] border border-[#DBEAFE] rounded-xl px-4 py-3">
-                <svg className="w-4 h-4 text-[#1E3A8A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
-                </svg>
-                <p className="text-base font-semibold text-[#1E3A8A]">Scan and submit details in a proper manner</p>
-              </div>
-            </div>
+          <div className="flex gap-1 justify-center mb-8 bg-[#F4EDE2] border border-[#E5D9C8] rounded-2xl p-1.5 max-w-sm mx-auto">
+            {([
+              { key: "venue",    label: "Venue"     },
+              { key: "location", label: "Location"  },
+              { key: "city",     label: "Host City" },
+            ] as const).map(t => (
+              <button key={t.key} onClick={() => setVenueTab(t.key)}
+                className={`flex-1 py-2.5 px-4 rounded-xl text-base font-bold transition-all duration-200 ${
+                  venueTab === t.key
+                    ? "bg-[#1E3A8A] text-white shadow-md"
+                    : "text-[#6B7280] hover:text-[#374151]"
+                }`}>
+                {t.label}
+              </button>
+            ))}
+          </div>
 
-            {/* Instructions */}
-            <div className="max-w-sm">
-              <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-4">How to Submit</h3>
-              <div className="space-y-4">
-                {[
-                  { n: "1", text: "Scan the QR code using your smartphone camera" },
-                  { n: "2", text: "Fill in your personal and institutional details accurately" },
-                  { n: "3", text: "Provide your abstract title and full abstract text" },
-                  { n: "4", text: "Select the relevant conference theme (1–6)" },
-                  { n: "5", text: "Submit before the deadline: 31 August 2026" },
-                ].map(s => (
-                  <div key={s.n} className="flex items-start gap-4">
-                    <span className="w-7 h-7 rounded-full bg-[#1E3A8A] text-white text-sm font-bold flex items-center justify-center shrink-0 mt-0.5">{s.n}</span>
-                    <p className="text-[#374151] text-lg">{s.text}</p>
+          <div className="card overflow-hidden">
+
+            {/* VENUE TAB */}
+            {venueTab === "venue" && (
+              <div className="p-8 grid md:grid-cols-2 gap-8 items-start">
+                <div>
+                  <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-1">IIT Kharagpur Campus</h3>
+                  <p className="text-[#C4A484] font-semibold text-base mb-5">Dept. of Geology &amp; Geophysics</p>
+                  <p className="text-[#374151] leading-relaxed mb-5 text-base">
+                    IIT Kharagpur is India's first and oldest IIT, founded in 1951. Spanning over 2,100 acres, the campus is a self-contained township with world-class academic infrastructure, auditoriums, and all modern amenities.
+                  </p>
+                  <p className="text-[#374151] leading-relaxed mb-6 text-base">
+                    SSE 2026 will be hosted at the <strong>Kalidas Auditorium and Vikramshila Foyer</strong> — equipped with high-capacity seminar halls, poster display areas, and networking spaces.
+                  </p>
+                  <div className="space-y-3 text-base">
+                    {[
+                      { icon: "📍", text: "IIT Kharagpur, Kharagpur – 721302, West Bengal" },
+                      { icon: "📞", text: "+91-3222-283380" },
+                      { icon: "✉️", text: "scienceforthesustainableearth@gmail.com" },
+                      { icon: "🌐", text: "iitkgp.ac.in/department/GG" },
+                    ].map(({ icon, text }) => (
+                      <div key={text} className="flex items-center gap-3 text-[#374151]">
+                        <span>{icon}</span><span>{text}</span>
+                      </div>
+                    ))}
                   </div>
-                ))}
+                </div>
+                <div className="space-y-4">
+                  {[
+                    { icon: "🏛️", title: "World-Class Facilities",  desc: "State-of-the-art seminar halls, projection systems, and dedicated poster display areas." },
+                    { icon: "🏨", title: "On-Campus Accommodation", desc: "Guest houses and hostels available for outstation participants at subsidised rates." },
+                    { icon: "🔬", title: "Research Labs",           desc: "Optional visits to GG department laboratories during the conference." },
+                  ].map(c => (
+                    <div key={c.title} className="flex gap-4 p-4 rounded-2xl bg-[#FAF7F2] border border-[#E5D9C8] hover:border-[#C4A484] transition-colors">
+                      <span className="text-2xl mt-0.5">{c.icon}</span>
+                      <div>
+                        <h4 className="font-bold text-[#1E3A8A] text-sm mb-1">{c.title}</h4>
+                        <p className="text-[#6B7280] text-sm leading-relaxed">{c.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
-              <div className="mt-6 p-4 rounded-xl bg-[#F4EDE2] border border-[#E5D9C8]">
-                <p className="text-sm text-[#9C7B4A] font-bold uppercase tracking-wide mb-1">Submission Deadline</p>
-                <p className="text-[#1E3A8A] font-bold text-2xl">31 August 2026</p>
+            )}
+
+            {/* LOCATION TAB */}
+            {venueTab === "location" && (
+              <div>
+                <div className="p-6 border-b border-[#E5D9C8] bg-[#FAF7F2]">
+                  <h3 className="font-serif font-bold text-[#1E3A8A] text-2xl">IIT Kharagpur — Campus Map</h3>
+                  <p className="text-[#6B7280] text-base mt-1">22°18′59.8″N 87°18′7.0″E · Kharagpur, West Bengal, India</p>
+                </div>
+                <iframe src={MAPS_EMBED} width="100%" height="400" style={{ border: 0, display: "block" }}
+                  allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"
+                  title="IIT Kharagpur Google Map" />
+                <div className="p-6 grid sm:grid-cols-3 gap-4 border-t border-[#E5D9C8] bg-[#FAF7F2]">
+                  {[
+                    { icon: "✈️", title: "Nearest Airport", desc: "Kolkata (CCU) — 130 km, approx. 2.5 hrs by road or direct train" },
+                    { icon: "🚂", title: "By Train",         desc: "Kharagpur Junction — major hub with direct trains from all metros" },
+                    { icon: "🚌", title: "By Road",          desc: "NH-16 (Kolkata–Chennai highway) passes through Kharagpur" },
+                  ].map(c => (
+                    <div key={c.title} className="p-4 rounded-2xl bg-white border border-[#E5D9C8] text-center shadow-card">
+                      <span className="text-2xl block mb-2">{c.icon}</span>
+                      <h4 className="font-bold text-[#1E3A8A] text-base mb-1">{c.title}</h4>
+                      <p className="text-[#6B7280] text-sm leading-relaxed">{c.desc}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
+
+            {/* HOST CITY TAB */}
+            {venueTab === "city" && (
+              <div className="p-8">
+                <div className="flex items-start gap-6 mb-8">
+                  <div className="w-16 h-16 rounded-2xl bg-[#1E3A8A] flex items-center justify-center text-3xl shrink-0">🏙️</div>
+                  <div>
+                    <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-1">Kharagpur, West Bengal</h3>
+                    <p className="text-[#374151] text-lg leading-relaxed">
+                      A calm, student-friendly town known globally as the home of IIT Kharagpur — India's first and largest IIT with over 22,000 students on campus.
+                    </p>
+                  </div>
+                </div>
+                <div className="grid sm:grid-cols-2 gap-4">
+                  {[
+                    { icon: "🎓", title: "Academic Hub",           desc: "Home to IIT Kharagpur (est. 1951) — one of Asia's premier research universities." },
+                    { icon: "🌿", title: "Peaceful Environment",   desc: "A green, pollution-free campus township ideal for academic gatherings and focused scientific discourse." },
+                    { icon: "🔗", title: "Excellent Connectivity", desc: "Kharagpur Junction is one of India's busiest railway stations with direct trains to Kolkata, Mumbai, and Delhi." },
+                    { icon: "🌡️", title: "Climate in November",    desc: "Post-monsoon season — pleasant weather, 18°C–29°C, ideal for outdoor networking and campus walks." },
+                    { icon: "🏨", title: "Accommodation",          desc: "Campus guest houses and nearby hotels available. The secretariat will assist with booking." },
+                    { icon: "🍛", title: "Food & Culture",         desc: "Diverse campus dining, local Bengali cuisine, and a vibrant student culture make Kharagpur welcoming." },
+                  ].map(c => (
+                    <div key={c.title} className="p-5 rounded-2xl border border-[#E5D9C8] bg-[#FAF7F2] hover:border-[#C4A484] transition-colors">
+                      <span className="text-xl mb-2 block">{c.icon}</span>
+                      <h4 className="font-bold text-[#1E3A8A] text-base mb-1">{c.title}</h4>
+                      <p className="text-[#6B7280] text-base leading-relaxed">{c.desc}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </section>
@@ -874,255 +952,6 @@ export default function App() {
               )}
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ── VENUE / LOCATION / HOST CITY ─────────────────────────────────── */}
-      <section id="venue" className="py-24 bg-white border-y border-[#E5D9C8]">
-        <div ref={venueReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(venueReveal.visible)}`}>
-          <div className="text-center mb-12">
-            <SectionLabel text="Getting There" />
-            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Venue &amp; Location</h2>
-            <p className="text-[#6B7280] text-xl">Everything you need to plan your visit to IIT Kharagpur.</p>
-          </div>
-
-          <div className="flex gap-1 justify-center mb-8 bg-[#F4EDE2] border border-[#E5D9C8] rounded-2xl p-1.5 max-w-sm mx-auto">
-            {([
-              { key: "venue",    label: "Venue"     },
-              { key: "location", label: "Location"  },
-              { key: "city",     label: "Host City" },
-            ] as const).map(t => (
-              <button key={t.key} onClick={() => setVenueTab(t.key)}
-                className={`flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all duration-200 ${
-                  venueTab === t.key
-                    ? "bg-[#1E3A8A] text-white shadow-md"
-                    : "text-[#6B7280] hover:text-[#374151]"
-                }`}>
-                {t.label}
-              </button>
-            ))}
-          </div>
-
-          <div className="card overflow-hidden">
-
-            {/* VENUE TAB */}
-            {venueTab === "venue" && (
-              <div className="p-8 grid md:grid-cols-2 gap-8 items-start">
-                <div>
-                  <h3 className="text-xl font-serif font-bold text-[#1E3A8A] mb-1">IIT Kharagpur Campus</h3>
-                  <p className="text-[#C4A484] font-semibold text-sm mb-5">Dept. of Geology &amp; Geophysics</p>
-                  <p className="text-[#374151] leading-relaxed mb-5 text-base">
-                    IIT Kharagpur is India's first and oldest IIT, founded in 1951. Spanning over 2,100 acres, the campus is a self-contained township with world-class academic infrastructure, auditoriums, and all modern amenities.
-                  </p>
-                  <p className="text-[#374151] leading-relaxed mb-6 text-base">
-                    SSE 2026 will be hosted at the <strong>Kalidas Auditorium and Vikramshila Foyer</strong> — equipped with high-capacity seminar halls, poster display areas, and networking spaces.
-                  </p>
-                  <div className="space-y-3 text-sm">
-                    {[
-                      { icon: "📍", text: "IIT Kharagpur, Kharagpur – 721302, West Bengal" },
-                      { icon: "📞", text: "+91-3222-283380" },
-                      { icon: "✉️", text: "scienceforthesustainableearth@gmail.com" },
-                      { icon: "🌐", text: "iitkgp.ac.in/department/GG" },
-                    ].map(({ icon, text }) => (
-                      <div key={text} className="flex items-center gap-3 text-[#374151]">
-                        <span>{icon}</span><span>{text}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div className="space-y-4">
-                  {[
-                    { icon: "🏛️", title: "World-Class Facilities",  desc: "State-of-the-art seminar halls, projection systems, and dedicated poster display areas." },
-                    { icon: "🏨", title: "On-Campus Accommodation", desc: "Guest houses and hostels available for outstation participants at subsidised rates." },
-                    { icon: "🔬", title: "Research Labs",           desc: "Optional visits to GG department laboratories during the conference." },
-                  ].map(c => (
-                    <div key={c.title} className="flex gap-4 p-4 rounded-2xl bg-[#FAF7F2] border border-[#E5D9C8] hover:border-[#C4A484] transition-colors">
-                      <span className="text-2xl mt-0.5">{c.icon}</span>
-                      <div>
-                        <h4 className="font-bold text-[#1E3A8A] text-sm mb-1">{c.title}</h4>
-                        <p className="text-[#6B7280] text-sm leading-relaxed">{c.desc}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* LOCATION TAB */}
-            {venueTab === "location" && (
-              <div>
-                <div className="p-6 border-b border-[#E5D9C8] bg-[#FAF7F2]">
-                  <h3 className="font-serif font-bold text-[#1E3A8A] text-lg">IIT Kharagpur — Campus Map</h3>
-                  <p className="text-[#6B7280] text-sm mt-1">22°18′59.8″N 87°18′7.0″E · Kharagpur, West Bengal, India</p>
-                </div>
-                <iframe src={MAPS_EMBED} width="100%" height="400" style={{ border: 0, display: "block" }}
-                  allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                  title="IIT Kharagpur Google Map" />
-                <div className="p-6 grid sm:grid-cols-3 gap-4 border-t border-[#E5D9C8] bg-[#FAF7F2]">
-                  {[
-                    { icon: "✈️", title: "Nearest Airport", desc: "Kolkata (CCU) — 130 km, approx. 2.5 hrs by road or direct train" },
-                    { icon: "🚂", title: "By Train",         desc: "Kharagpur Junction — major hub with direct trains from all metros" },
-                    { icon: "🚌", title: "By Road",          desc: "NH-16 (Kolkata–Chennai highway) passes through Kharagpur" },
-                  ].map(c => (
-                    <div key={c.title} className="p-4 rounded-2xl bg-white border border-[#E5D9C8] text-center shadow-card">
-                      <span className="text-2xl block mb-2">{c.icon}</span>
-                      <h4 className="font-bold text-[#1E3A8A] text-sm mb-1">{c.title}</h4>
-                      <p className="text-[#6B7280] text-xs leading-relaxed">{c.desc}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* HOST CITY TAB */}
-            {venueTab === "city" && (
-              <div className="p-8">
-                <div className="flex items-start gap-6 mb-8">
-                  <div className="w-16 h-16 rounded-2xl bg-[#1E3A8A] flex items-center justify-center text-3xl shrink-0">🏙️</div>
-                  <div>
-                    <h3 className="text-xl font-serif font-bold text-[#1E3A8A] mb-1">Kharagpur, West Bengal</h3>
-                    <p className="text-[#374151] text-base leading-relaxed">
-                      A calm, student-friendly town known globally as the home of IIT Kharagpur — India's first and largest IIT with over 22,000 students on campus.
-                    </p>
-                  </div>
-                </div>
-                <div className="grid sm:grid-cols-2 gap-4">
-                  {[
-                    { icon: "🎓", title: "Academic Hub",           desc: "Home to IIT Kharagpur (est. 1951) — one of Asia's premier research universities." },
-                    { icon: "🌿", title: "Peaceful Environment",   desc: "A green, pollution-free campus township ideal for academic gatherings and focused scientific discourse." },
-                    { icon: "🔗", title: "Excellent Connectivity", desc: "Kharagpur Junction is one of India's busiest railway stations with direct trains to Kolkata, Mumbai, and Delhi." },
-                    { icon: "🌡️", title: "Climate in November",    desc: "Post-monsoon season — pleasant weather, 18°C–29°C, ideal for outdoor networking and campus walks." },
-                    { icon: "🏨", title: "Accommodation",          desc: "Campus guest houses and nearby hotels available. The secretariat will assist with booking." },
-                    { icon: "🍛", title: "Food & Culture",         desc: "Diverse campus dining, local Bengali cuisine, and a vibrant student culture make Kharagpur welcoming." },
-                  ].map(c => (
-                    <div key={c.title} className="p-5 rounded-2xl border border-[#E5D9C8] bg-[#FAF7F2] hover:border-[#C4A484] transition-colors">
-                      <span className="text-xl mb-2 block">{c.icon}</span>
-                      <h4 className="font-bold text-[#1E3A8A] text-sm mb-1">{c.title}</h4>
-                      <p className="text-[#6B7280] text-sm leading-relaxed">{c.desc}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* ── PAYMENT ──────────────────────────────────────────────────────── */}
-      <section id="payment" className="py-24 bg-[#FAF7F2]">
-        <div ref={paymentReveal.ref} className={`max-w-3xl mx-auto px-6 ${reveal(paymentReveal.visible)}`}>
-          <div className="text-center mb-10">
-            <SectionLabel text="Step 1 of 2 — Payment" />
-            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Registration &amp; Payment</h2>
-            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">
-              Complete the registration fee payment before submitting your abstract. Use the QR code to pay via UPI.
-            </p>
-          </div>
-
-          <div className="card p-8 md:p-10">
-            <div className="flex flex-col md:flex-row items-center gap-10">
-              {/* QR Card */}
-              <div className="flex flex-col items-center gap-4 shrink-0">
-                <div className="bg-white rounded-2xl p-5 shadow-card border-2 border-[#E5D9C8]">
-                  <img src="/assets/payment-qr.png" alt="Payment QR Code" className="w-44 h-44 object-contain" />
-                </div>
-                <div className="bg-[#EFF6FF] rounded-2xl px-6 py-3 text-center border border-[#DBEAFE] w-full">
-                  <p className="text-xs font-bold text-[#1E3A8A] uppercase tracking-wide mb-0.5">Registration Fee</p>
-                  <p className="text-3xl font-serif font-extrabold text-[#1E3A8A]">₹500</p>
-                </div>
-              </div>
-              {/* Info */}
-              <div className="flex-1">
-                <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-3">How to Pay</h3>
-                <ol className="space-y-3 mb-6">
-                  {["Scan the QR code using any UPI app (GPay, PhonePe, Paytm, etc.)", "Pay the registration fee of ₹500", "Note down your Transaction ID from the payment receipt", "Fill the Payment Confirmation form below to unlock abstract submission"].map((s, i) => (
-                    <li key={i} className="flex items-start gap-3 text-[#374151] text-base">
-                      <span className="w-6 h-6 rounded-full bg-[#1E3A8A] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{i+1}</span>
-                      <span>{s}</span>
-                    </li>
-                  ))}
-                </ol>
-                <button onClick={() => { setShowPaymentModal(true); }}
-                  className="flex items-center gap-2.5 px-7 py-4 rounded-xl btn-primary text-white font-bold text-base shadow-royal">
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
-                  </svg>
-                  Proceed to Payment
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── PAYMENT CONFIRMATION ─────────────────────────────────────────── */}
-      <section id="confirm-payment" className="py-16 bg-white border-y border-[#E5D9C8]">
-        <div ref={confirmReveal.ref} className={`max-w-2xl mx-auto px-6 ${reveal(confirmReveal.visible)}`}>
-          <div className="text-center mb-10">
-            <SectionLabel text="Step 2 of 2 — Confirmation" />
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-3">Confirm Your Payment</h2>
-            <p className="text-[#6B7280] text-lg">Fill in your payment details below. Abstract submission will unlock once confirmed.</p>
-          </div>
-
-          {isPaymentConfirmed ? (
-            <div className="card p-10 text-center">
-              <div className="w-16 h-16 rounded-full bg-green-100 border-2 border-green-300 flex items-center justify-center text-3xl mx-auto mb-4">✅</div>
-              <h3 className="text-xl font-bold text-green-700 mb-2">Payment Confirmed!</h3>
-              <p className="text-[#374151] mb-6">Payment received. You can now submit your abstract in the form below.</p>
-              <button onClick={() => scrollTo("register")}
-                className="px-8 py-3 rounded-xl btn-primary text-white font-bold text-sm shadow-royal">
-                Go to Abstract Submission ↓
-              </button>
-            </div>
-          ) : (
-            <div className="card p-8">
-              <div className="flex flex-col items-center gap-4 mb-8 p-6 bg-[#FAF7F2] rounded-2xl border border-[#E5D9C8]">
-                <img src="/assets/confirmation-qr.png" alt="Confirmation QR" className="w-36 h-36 object-contain rounded-xl border-2 border-[#E5D9C8] bg-white p-3 shadow-card" />
-                <p className="text-sm text-[#6B7280] text-center">Reference QR for confirmation</p>
-              </div>
-
-              <form className="space-y-5"
-                onSubmit={e => {
-                  e.preventDefault();
-                  const fd = new FormData(e.currentTarget);
-                  const txn = (fd.get("txnId") as string)?.trim();
-                  if (!txn) return;
-                  setConfirmStatus("loading");
-                  setTimeout(() => {
-                    setConfirmStatus("success");
-                    setIsPaymentConfirmed(true);
-                  }, 1000);
-                }}>
-                <div className="grid md:grid-cols-2 gap-5">
-                  <div>
-                    <label className="block text-base font-bold text-[#374151] mb-2">Full Name *</label>
-                    <input name="name" required placeholder="Your name" className={inputCls} />
-                  </div>
-                  <div>
-                    <label className="block text-base font-bold text-[#374151] mb-2">Email Address *</label>
-                    <input name="email" type="email" required placeholder="you@email.com" className={inputCls} />
-                  </div>
-                  <div>
-                    <label className="block text-base font-bold text-[#374151] mb-2">Transaction ID *</label>
-                    <input name="txnId" required placeholder="e.g. T2024112312345" className={inputCls} />
-                  </div>
-                  <div>
-                    <label className="block text-base font-bold text-[#374151] mb-2">Amount Paid *</label>
-                    <input name="amount" required placeholder="₹500" defaultValue="₹500" className={inputCls} />
-                  </div>
-                </div>
-                <div>
-                  <label className="block text-base font-bold text-[#374151] mb-2">Upload Payment Screenshot <span className="text-[#9CA3AF] font-normal">(optional)</span></label>
-                  <input name="screenshot" type="file" accept="image/*"
-                    className="w-full text-sm text-[#374151] file:mr-4 file:py-2.5 file:px-5 file:rounded-xl file:border-0 file:text-sm file:font-bold file:bg-[#EFF6FF] file:text-[#1E3A8A] hover:file:bg-[#DBEAFE] border border-[#E5D9C8] rounded-xl p-2 bg-[#FAF7F2] cursor-pointer transition-all" />
-                </div>
-                <button type="submit" disabled={confirmStatus === "loading"}
-                  className="w-full py-4 rounded-xl btn-primary text-white font-bold text-base shadow-royal disabled:opacity-50">
-                  {confirmStatus === "loading" ? "Confirming…" : "Confirm Payment"}
-                </button>
-              </form>
-            </div>
-          )}
         </div>
       </section>
 
@@ -1192,23 +1021,21 @@ export default function App() {
                   </div>
                 </div>
 
-                {(presentationType === "oral" || presentationType === "poster") && (
-                  <div className="space-y-5">
-                    <div>
-                      <label className="block text-base font-bold text-[#374151] mb-2">Presentation Title</label>
-                      <input {...register("presentationTitle")}
-                        placeholder="Enter the title of your paper / presentation" className={inputCls} />
-                    </div>
-                    <div>
-                      <label className="block text-base font-bold text-[#374151] mb-2">Related Theme</label>
-                      <select {...register("theme")} className={inputCls + " cursor-pointer"}>
-                        {THEMES.map(t => (
-                          <option key={t.id} value={t.title}>{t.id}. {t.title}</option>
-                        ))}
-                      </select>
-                    </div>
+                <div className="space-y-5">
+                  <div>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Presentation Title</label>
+                    <input {...register("presentationTitle")}
+                      placeholder="Enter the title of your paper / presentation" className={inputCls} />
                   </div>
-                )}
+                  <div>
+                    <label className="block text-base font-bold text-[#374151] mb-2">Related Theme</label>
+                    <select {...register("theme")} className={inputCls + " cursor-pointer"}>
+                      {THEMES.map(t => (
+                        <option key={t.id} value={t.title}>{t.id}. {t.title}</option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
 
                 {formStatus === "error" && (
                   <div className="bg-red-50 border border-red-200 text-red-600 rounded-xl px-4 py-3 text-sm">
@@ -1233,6 +1060,136 @@ export default function App() {
                 </button>
               </form>
             )}
+          </div>
+        </div>
+      </section>
+
+      {/* ── PAYMENT ──────────────────────────────────────────────────────── */}
+      <section id="payment" className="py-24 bg-[#FAF7F2]">
+        <div ref={paymentReveal.ref} className={`max-w-3xl mx-auto px-6 ${reveal(paymentReveal.visible)}`}>
+          <div className="text-center mb-10">
+            <SectionLabel text="Step 1 of 2 — Payment" />
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Payment</h2>
+            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">
+              Complete the registration fee payment using the QR code. Scan with any UPI app to pay.
+            </p>
+          </div>
+
+          <div className="card p-8 md:p-10">
+            <div className="flex flex-col md:flex-row items-center gap-10">
+              {/* QR Card */}
+              <div className="flex flex-col items-center gap-4 shrink-0">
+                <div className="bg-white rounded-2xl p-5 shadow-card border-2 border-[#E5D9C8]">
+                  <img src="/assets/payment-qr.png" alt="Payment QR Code" className="w-44 h-44 object-contain" />
+                </div>
+                <div className="bg-[#EFF6FF] rounded-2xl px-6 py-3 text-center border border-[#DBEAFE] w-full">
+                  <p className="text-xs font-bold text-[#1E3A8A] uppercase tracking-wide mb-0.5">Registration Fee</p>
+                  <p className="text-3xl font-serif font-extrabold text-[#1E3A8A]">₹500</p>
+                </div>
+              </div>
+              {/* Info */}
+              <div className="flex-1">
+                <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-3">How to Pay</h3>
+                <ol className="space-y-3 mb-6">
+                  {["Scan the QR code using any UPI app (GPay, PhonePe, Paytm, etc.)", "Pay the registration fee of ₹500", "Note down your Transaction ID from the payment receipt", "Fill the Payment Confirmation form below to unlock abstract submission"].map((s, i) => (
+                    <li key={i} className="flex items-start gap-3 text-[#374151] text-base">
+                      <span className="w-6 h-6 rounded-full bg-[#1E3A8A] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{i+1}</span>
+                      <span>{s}</span>
+                    </li>
+                  ))}
+                </ol>
+                <button onClick={() => { setShowPaymentModal(true); }}
+                  className="flex items-center gap-2.5 px-7 py-4 rounded-xl btn-primary text-white font-bold text-base shadow-royal">
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
+                  </svg>
+                  Proceed to Payment
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── PAYMENT CONFIRMATION ─────────────────────────────────────────── */}
+      <section id="confirm-payment" className="py-16 bg-white border-y border-[#E5D9C8]">
+        <div ref={confirmReveal.ref} className={`max-w-2xl mx-auto px-6 ${reveal(confirmReveal.visible)}`}>
+          <div className="text-center mb-10">
+            <SectionLabel text="Step 2 of 2 — Confirmation" />
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#1E3A8A] mb-3">Confirm Your Payment</h2>
+            <p className="text-[#6B7280] text-lg">Scan the QR code below to confirm your payment.</p>
+          </div>
+
+          {isPaymentConfirmed ? (
+            <div className="card p-10 text-center">
+              <div className="w-16 h-16 rounded-full bg-green-100 border-2 border-green-300 flex items-center justify-center text-3xl mx-auto mb-4">✅</div>
+              <h3 className="text-xl font-bold text-green-700 mb-2">Payment Confirmed!</h3>
+              <p className="text-[#374151] mb-6">Payment received. You can now submit your abstract in the form below.</p>
+              <button onClick={() => scrollTo("register")}
+                className="px-8 py-3 rounded-xl btn-primary text-white font-bold text-sm shadow-royal">
+                Go to Abstract Submission ↓
+              </button>
+            </div>
+          ) : (
+            <div className="card p-8 flex flex-col items-center justify-center">
+              <div className="flex flex-col items-center gap-4 p-6 bg-[#FAF7F2] rounded-2xl border border-[#E5D9C8]">
+                <img src="/assets/confirmation-qr.png" alt="Confirmation QR" className="w-36 h-36 object-contain rounded-xl border-2 border-[#E5D9C8] bg-white p-3 shadow-card" />
+                <p className="text-sm text-[#6B7280] text-center">Reference QR for confirmation</p>
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* ── QR / ABSTRACT SUBMISSION ─────────────────────────────────────── */}
+      <section id="abstract" className="py-24 bg-white border-y border-[#E5D9C8]">
+        <div ref={qrReveal.ref} className={`max-w-4xl mx-auto px-6 ${reveal(qrReveal.visible)}`}>
+          <div className="text-center mb-12">
+            <SectionLabel text="Abstract Submission" />
+            <h2 className="text-5xl md:text-6xl font-serif font-bold text-[#1E3A8A] mb-4">Scan and Fill Details</h2>
+            <p className="text-[#6B7280] text-xl max-w-xl mx-auto">Scan the QR code below and submit your details in a proper manner.</p>
+          </div>
+
+          <div className="flex flex-col md:flex-row items-center justify-center gap-12">
+            {/* QR Code */}
+            <div className="flex flex-col items-center gap-6">
+              <div className="bg-white rounded-3xl p-6 shadow-card-md border-2 border-[#E5D9C8]">
+                <img
+                  src="/assets/qr.png"
+                  alt="QR Code for Abstract Submission"
+                  className="w-56 h-56 object-contain"
+                />
+              </div>
+              <div className="flex items-center gap-2 bg-[#EFF6FF] border border-[#DBEAFE] rounded-xl px-4 py-3">
+                <svg className="w-4 h-4 text-[#1E3A8A] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
+                </svg>
+                <p className="text-base font-semibold text-[#1E3A8A]">Scan and submit details in a proper manner</p>
+              </div>
+            </div>
+
+            {/* Instructions */}
+            <div className="max-w-sm">
+              <h3 className="text-2xl font-serif font-bold text-[#1E3A8A] mb-4">How to Submit</h3>
+              <div className="space-y-4">
+                {[
+                  { n: "1", text: "Scan the QR code using your smartphone camera" },
+                  { n: "2", text: "Fill in your personal and institutional details accurately" },
+                  { n: "3", text: "Provide your abstract title and full abstract text" },
+                  { n: "4", text: "Select the relevant conference theme (1–6)" },
+                  { n: "5", text: "Submit before the deadline: 31 August 2026" },
+                ].map(s => (
+                  <div key={s.n} className="flex items-start gap-4">
+                    <span className="w-7 h-7 rounded-full bg-[#1E3A8A] text-white text-sm font-bold flex items-center justify-center shrink-0 mt-0.5">{s.n}</span>
+                    <p className="text-[#374151] text-lg">{s.text}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-6 p-4 rounded-xl bg-[#F4EDE2] border border-[#E5D9C8]">
+                <p className="text-sm text-[#9C7B4A] font-bold uppercase tracking-wide mb-1">Submission Deadline</p>
+                <p className="text-[#1E3A8A] font-bold text-2xl">31 August 2026</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
